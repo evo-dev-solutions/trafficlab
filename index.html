@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TrafficLab — compare traffic lights in a city</title>
+    <meta
+      name="description"
+      content="Build a city and compare traffic-light strategies: fixed timers against queue-adaptive lights, measured in waiting time and throughput. Open source."
+    />
+    <meta property="og:title" content="TrafficLab" />
+    <meta property="og:description" content="Which traffic lights keep cars moving?" />
+    <meta property="og:image" content="social-card.jpg" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+    <header class="top">
+      <div>
+        <h1 data-i18n="title">TrafficLab</h1>
+        <p class="tagline" data-i18n="tagline"></p>
+      </div>
+      <button id="lang" type="button" class="lang" data-i18n="langSwitch" data-i18n-attr="aria-label:langLabel"></button>
+    </header>
+    <p class="notice" role="note" data-i18n="notice"></p>
+
+    <main id="main" class="lab">
+      <section class="card" aria-labelledby="s-city">
+        <h2 id="s-city" data-i18n="city"></h2>
+        <p class="help" data-i18n="cityHelp"></p>
+        <canvas id="city" role="img" aria-label="City map" data-i18n-attr="aria-label:city"></canvas>
+        <div class="actions">
+          <button id="play" type="button" class="primary" data-i18n="play"></button>
+          <button id="step" type="button" data-i18n="step"></button>
+          <button id="reset" type="button" data-i18n="reset"></button>
+          <span id="state" class="muted" role="status" aria-live="polite"></span>
+        </div>
+      </section>
+
+      <div class="side">
+        <section class="card" aria-labelledby="s-controls">
+          <h2 id="s-controls" data-i18n="strategy"></h2>
+          <label class="field"
+            ><span data-i18n="strategy"></span>
+            <select id="strategy">
+              <option value="fixed" data-i18n="fixed">Fixed timer</option>
+              <option value="adaptive" data-i18n="adaptive">Adaptive</option>
+            </select>
+          </label>
+          <label class="field"
+            ><span data-i18n="demand"></span>
+            <output id="demand-out"></output>
+            <input id="demand" type="range" min="0.1" max="0.9" step="0.05" value="0.55" />
+          </label>
+        </section>
+
+        <section class="card" aria-labelledby="s-measures">
+          <h2 id="s-measures" data-i18n="measures"></h2>
+          <dl id="measures" class="readouts"></dl>
+        </section>
+
+        <section class="card" aria-labelledby="s-compare">
+          <h2 id="s-compare" data-i18n="compare"></h2>
+          <p class="help" data-i18n="compareHelp"></p>
+          <button id="compare" type="button" data-i18n="compare"></button>
+          <p id="compare-result" class="status" role="status" aria-live="polite"></p>
+        </section>
+      </div>
+    </main>
+
+    <dialog id="onboard" aria-labelledby="onboard-title">
+      <h2 id="onboard-title" data-i18n="onboardTitle"></h2>
+      <p data-i18n="onboardBody"></p>
+      <form method="dialog"><button type="submit" class="primary" data-i18n="onboardClose"></button></form>
+    </dialog>
+
+    <footer class="foot">
+      <p>MIT · <a href="https://github.com/evo-dev-solutions/trafficlab">GitHub</a> · Evo Dev Solutions</p>
+    </footer>
+    <script type="module" src="assets/app.js"></script>
+  </body>
+</html>
