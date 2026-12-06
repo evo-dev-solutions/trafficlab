@@ -112,7 +112,7 @@ function render(): void {
     dd.dataset['key'] = k;
     dl.append(dt, dd);
   }
-  $('state').textContent = playing ? t('pause') : t('play');
+  $('state').textContent = t(playing ? 'running' : 'paused');
 }
 
 function tick(now: number): void {
