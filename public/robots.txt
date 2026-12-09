@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://evo-dev-solutions.netlify.app/trafficlab/sitemap.xml
+Sitemap: https://evo-dev-solutions.github.io/trafficlab/sitemap.xml

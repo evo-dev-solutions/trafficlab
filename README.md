@@ -9,7 +9,7 @@
 
 > A simplified model: one car per approach at a time, a grid of intersections, cars entering and leaving at the border. It is a teaching tool, not a traffic engineering model.
 
-Live demo: <https://evo-dev-solutions.netlify.app/trafficlab/> (English by default, French via the **FR** button or `?lang=fr`).
+Live demo: <https://evo-dev-solutions.github.io/trafficlab/> (English by default, French via the **FR** button or `?lang=fr`).
 
 ![TrafficLab in English](docs/screenshots/desktop.png)
 
