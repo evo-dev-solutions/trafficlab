@@ -9,7 +9,7 @@
     "type": "git",
     "url": "https://github.com/evo-dev-solutions/trafficlab.git"
   },
-  "homepage": "https://evo-dev-solutions.netlify.app/trafficlab/",
+  "homepage": "https://evo-dev-solutions.github.io/trafficlab/",
   "scripts": {
     "build": "node scripts/build.mjs",
     "dev": "node scripts/build.mjs --watch",
